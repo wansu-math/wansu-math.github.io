@@ -1,56 +1,52 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "Wansu Kim (金完洙)"
+excerpt: "Associate professor at KAIST"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+I am currently an associate professor at KAIST (Daejeon, South Korea) from February 2019.
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+I am interested in $p$-adic Hodge theory and $p$-adic cohomology theories, Barsotti-Tate groups, Shimura varieties and their local analogue (Rapoport-Zink spaces), and their function field analogues. I am also interested in the application of $p$-adic cohomology theory to the function field case of the equivariant BSD conjecture.
 
-A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+My email address is: wansu dot math at gmail dot com.
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+## Preprints
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
+They can also be found on the arXiv, although the versions posted here can be slightly more up-to-date (due to my tendency to frequently revise my preprints).
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+- (joint with Minju Park) [Convergence of orbital integrals on unitary groups in positive characteristic](https://drive.google.com/file/d/1PiaEYibWzx3ScfMq_w7Xv0j7uNkYhWTT/view?usp=sharing) (Last updated: 7th May 2026)
+- (joint with Yong-Gyu Choi, Junyeong Park) [On properness of moduli stacks of $\mathcal{D}^{\times}$-shtukas over ramified legs](https://drive.google.com/file/d/1yYZq8RaJrLfSE5IIF9ID26GhS_ihc35q/view?usp=sharing) (Last updated: 22nd May 2025), [arXiv:2505.18977](https://arxiv.org/abs/2505.18977)
+- (joint with Ki-Seng Tan, Fabien Trihan, Kwok-Wing Tsoi) [On a Birch and Swinnerton-Dyer type conjecture for the Hasse-Weil-Artin L-functions in characteristic $p>0$](https://drive.google.com/file/d/1oAb4uiDTZYQYUQzmf-XrVH43gJJbbaG7/view?usp=sharing) (Last updated: 19th November 2024), arXiv version: [arXiv:2411.12404](https://arxiv.org/abs/2411.12404v1)
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+## Publications
 
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+- (joint with David Burns, Mahesh Kakde) On a refinement of the Birch and Swinnerton-Dyer Conjecture in positive characteristic, [arXiv:1805.03611](https://arxiv.org/pdf/1805.03611) -- Algebra & Number Theory, Vol 20, No 4 (2026), pp 629-695.
+- (joint with Paul Hamacher) Point Counting on Igusa Varieties for function fields, [arXiv:2208.01069](https://arxiv.org/abs/2208.01069) -- Advances in Mathematics, 480C (2025), Article number 110517, 88 pages.
+- Around the Mantovan formula, [RIMS Kôkyûroku 2295 (2024), 33–44](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2295-04.pdf).
+- (joint with Paul Hamacher) On G-isoshtukas over function fields, [arXiv:2003.07389](https://arxiv.org/abs/2003.07389) -- Selecta Math. Vol 27 (2021), Article number 75, 35 pages.
+- (joint with Urs Hartl) Local Shtukas, Hodge-Pink Structures and Galois Representations, [arXiv:1512.05893](http://arxiv.org/abs/1512.05893) -- Proceedings of the conference on "t-motives: Hodge structures, transcendence and other motivic aspects", BIRS, Banff, Canada 2009, Editors G. Böckle, D. Goss, U. Hartl, M. Papanikolas, European Mathematical Society (2020), pp 183-260.
+- (joint with Paul Hamacher) l-adic étale cohomology of Shimura varieties of Hodge type with non-trivial coefficients, [arXiv:1711.07123](https://arxiv.org/abs/1711.07123) -- Math. Ann. Vol 375 (2019), No 3-4, pp 973-1044.
+- On central leaves of Hodge-type Shimura varieties with parahoric level structure, [arXiv:1703.04470](http://arxiv.org/abs/1703.04470) -- Math. Z. Vol 291 (2019), No 1-2, pp 329-363.
+- Rapoport-Zink uniformisation of Hodge-type Shimura varieties, Forum Math. Sigma (2018), Vol 6, e16.
+- Rapoport-Zink spaces of Hodge type, [arXiv:1308.5537](https://arxiv.org/abs/1308.5537) -- Forum Math. Sigma (2018), Vol 6, e8.
+- (joint with Keerthi Madapusi) [2-adic integral canonical models](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/2adic-integral-canonical-models/A775E4486CF0175DC1A8DBC872094E8C), Forum Math. Sigma (2016), Vol 4, e28.
+- [The relative Breuil-Kisin classification of p-divisible groups and finite flat group schemes](https://nms.kcl.ac.uk/wansu.kim/RelKisin.pdf), Int. Math. Res. Not. (2015), Vol 17, pp 8152-8232; [Erratum](https://nms.kcl.ac.uk/wansu.kim/Erratum.pdf): Int. Math. Res. Not. (2015), Vol 19, pp 8353-8356.
+- [The classification of p-divisible groups over 2-adic discrete valuation rings](https://nms.kcl.ac.uk/wansu.kim/2adicKisin.pdf), Math. Res. Lett. (2012), Vol 19, No 01, pp 121-141.
+- [Galois deformation theory for norm fields and flat deformation rings](https://nms.kcl.ac.uk/wansu.kim/GalDeforRev.pdf), J. Number Theory (2011), Vol 131, No 7, pp 1258-1275.
 
-**Markdown generator**
+## PhD Thesis
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+[Galois deformation theory for norm fields and its arithmetic applications](https://nms.kcl.ac.uk/wansu.kim/thesis.pdf)
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
+## Address
 
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
+KAIST, Department of Mathematical Sciences  
+291 Daehak-ro, Yuseong-gu  
+Daejeon, 34141  
+Republic of Korea
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+Email: wansu dot math at gmail dot com
