@@ -40,7 +40,7 @@ They can also be found on the arXiv, although the versions posted here can be sl
 
 ## PhD Thesis
 
-Galois deformation theory for norm fields and its arithmetic applications
+[Galois deformation theory for norm fields and its arithmetic applications](/files/thesis.pdf) (University of Michigan, 2009)
 
 ## Address
 
