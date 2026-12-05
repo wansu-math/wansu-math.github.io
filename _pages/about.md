@@ -18,8 +18,8 @@ My email address is: wansu dot math at gmail dot com.
 
 They can also be found on the arXiv, although the versions posted here can be slightly more up-to-date (due to my tendency to frequently revise my preprints).
 
-- (joint with Minju Park) [Convergence of orbital integrals on unitary groups in positive characteristic](https://drive.google.com/file/d/1PiaEYibWzx3ScfMq_w7Xv0j7uNkYhWTT/view?usp=sharing) (Last updated: 7th May 2026), [arXiv:2605.10053](https://arxiv.org/abs/2605.10053)
-- (joint with Yong-Gyu Choi, Junyeong Park) [On properness of moduli stacks of $\mathcal{D}^{\times}$-shtukas over ramified legs](https://drive.google.com/file/d/1yYZq8RaJrLfSE5IIF9ID26GhS_ihc35q/view?usp=sharing) (Last updated: 22nd May 2025), [arXiv:2505.18977](https://arxiv.org/abs/2505.18977)
+- (joint with Minju Park) [Convergence of orbital integrals on unitary groups in positive characteristic](/files/orbital-integrals-unitary.pdf) (Last updated: 5th December 2026), [arXiv:2605.10053](https://arxiv.org/abs/2605.10053)
+- (joint with Yong-Gyu Choi, Junyeong Park) [On properness of moduli stacks of $\mathcal{D}^{\times}$-shtukas over ramified legs](/files/properness-D-shtukas.pdf) (Last updated: 23rd October 2026), [arXiv:2505.18977](https://arxiv.org/abs/2505.18977)
 - (joint with Ki-Seng Tan, Fabien Trihan, Kwok-Wing Tsoi) [On a Birch and Swinnerton-Dyer type conjecture for the Hasse-Weil-Artin L-functions in characteristic $p>0$](https://drive.google.com/file/d/1oAb4uiDTZYQYUQzmf-XrVH43gJJbbaG7/view?usp=sharing) (Last updated: 19th November 2024), arXiv version: [arXiv:2411.12404](https://arxiv.org/abs/2411.12404v1)
 
 ## Publications
