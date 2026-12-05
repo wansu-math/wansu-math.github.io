@@ -23,7 +23,7 @@ repository               : "wansu-math/wansu-math.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : ""  # set to e.g. "wansu.jpg" (file in /images/) to show a photo
   name             : "Wansu Kim"
   pronouns         : # example: "she/her"  
   bio              : "Associate professor of mathematics"
